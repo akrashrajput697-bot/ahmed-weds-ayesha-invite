@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ahmed & Ayesha Wedding Invitation</title>
+<meta name="claude:search" content="A digital wedding invitation card with opening doors, a scratch heart that reveals the date, a countdown, event timeline, venue map link, dress code and a wishes message. Green and gold shaadi e-card.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=EB+Garamond&display=swap" rel="stylesheet">
+<style>
+:root{--g:#1f4a3a;--gold:#a9812f;--bg:#f6dfc6;--ink:#3b2e22;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 'EB Garamond',serif;text-align:center}
+main{max-width:430px;margin:auto}
+section{padding:48px 26px;border-bottom:1px solid #a9812f55}
+h1,h2{font-family:'Great Vibes',cursive;font-weight:400;color:var(--g);margin:0 0 12px}
+h1{font-size:62px;line-height:1.1}h2{font-size:40px}
+.hero{min-height:80vh;border:10px double var(--gold);border-radius:220px 220px 0 0;display:flex;flex-direction:column;justify-content:center}
+.door{position:fixed;top:0;bottom:0;width:50%;background:repeating-linear-gradient(90deg,#284f3c 0 22px,#305b46 22px 44px);z-index:5;transition:transform 1.8s ease}
+.l{left:0;border-right:3px solid #d8b45c}.r{right:0;border-left:3px solid #d8b45c}
+#seal{position:fixed;z-index:6;left:50%;top:50%;transform:translate(-50%,-50%);width:150px;height:150px;border-radius:50%;border:5px double var(--gold);background:var(--bg);color:var(--g);font:30px 'Great Vibes',cursive;cursor:pointer}
+.open .l{transform:translateX(-101%)}.open .r{transform:translateX(101%)}.open #seal{display:none}
+.scratch{position:relative;width:250px;height:220px;margin:auto}
+.scratch div,.scratch canvas{position:absolute;inset:0;clip-path:path('M125 215C40 155 0 115 0 65C0 25 30 0 65 0C95 0 115 18 125 40C135 18 155 0 185 0C220 0 250 25 250 65C250 115 210 155 125 215Z')}
+.scratch div{background:#fff3f0;padding-top:55px}
+canvas{touch-action:none}
+#count{display:flex;justify-content:center;gap:10px}
+#count span{background:#fff6;border:1px solid var(--gold);padding:8px;width:62px;font-size:14px}
+#count b{display:block;font-size:28px}
+.btn{display:inline-block;background:var(--g);color:#fff;padding:11px 22px;border:0;border-radius:30px;font:inherit;text-decoration:none;cursor:pointer;margin-top:12px}
+ol{list-style:none;text-align:left;border-left:2px solid var(--gold);padding-left:20px}li{margin-bottom:22px}
+textarea,input{width:100%;box-sizing:border-box;font:inherit;padding:10px;margin-top:8px;border:1px solid var(--gold);border-radius:8px;background:#fff9;color:var(--ink)}
+.door{background:radial-gradient(circle at 50% 50%,#3d6b55,#1f4a3a 70%);box-shadow:inset 0 0 0 12px #1f4a3a,inset 0 0 0 14px #d8b45c}
+#seal{box-shadow:0 8px 30px #0007}
+.curtain{position:fixed;top:0;bottom:0;width:50%;z-index:4;pointer-events:none;background:repeating-linear-gradient(90deg,#e8c9a8,#fbe9d6 18px,#d9b08c 40px);transition:transform 2s ease 1.3s}
+.cl{left:0;border-radius:0 0 80% 0}.cr{right:0;border-radius:0 0 0 80%}
+.open .cl{transform:translateX(-86%)}.open .cr{transform:translateX(86%)}
+@media(min-width:600px){.open .cl{transform:translateX(-101%)}.open .cr{transform:translateX(101%)}}
+main{background:linear-gradient(#fbead7,#f6dfc6)}
+.hero{margin:12px;padding:70px 40px;outline:1px solid var(--gold);outline-offset:-20px}
+h1{text-shadow:0 2px 0 #fff8}
+section:not(.hero)::before{content:'❀ ❦ ❀';display:block;color:var(--gold);letter-spacing:8px;margin-bottom:14px}
+.petal{position:fixed;top:-30px;z-index:3;pointer-events:none;color:#d98c8c;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(50px,110vh) rotate(360deg)}}
+#music{position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top,0px));z-index:7;width:44px;height:44px;border-radius:50%;border:1px solid #d8b45c;background:var(--g);color:#fff;font-size:20px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.petal{display:none}}
+/* rose theme */
+:root{--g:#7a1f3d;--gold:#b8893b;--bg:#fde8ea;--ink:#4a2530}
+main{background:radial-gradient(#d9798c22 2px,transparent 3px) 0 0/28px 28px,#fde8ea}
+section{margin:16px 14px;background:#fffaf8;border:1px solid #b8893b88;border-radius:24px;padding:34px 22px}
+.hero{margin:14px;padding:80px 26px 40px;border:2px solid var(--gold);border-radius:210px 210px 24px 24px;outline:1px solid var(--gold);outline-offset:-10px;background:linear-gradient(#fbd5da,#fffaf8 45%)}
+.door{background:radial-gradient(circle,#a03a5a,#63152f 75%);box-shadow:inset 0 0 0 12px #63152f,inset 0 0 0 14px #e3bd74}
+.l,.r{border-color:#e3bd74}
+#seal{background:radial-gradient(#fffaf8,#f7cdd3)}
+.curtain{background:repeating-linear-gradient(90deg,#efb4bd,#fde3e6 18px,#dd96a3 40px)}
+#count span{border-radius:40px 40px 10px 10px;background:var(--g);color:#fff;width:58px}
+ol{border-left-style:dotted;border-left-width:4px}
+.petal{color:#c2415f}
+/* powder blue theme */
+:root{--g:#35577d;--gold:#b59455;--bg:#eef4fa;--ink:#35445a}
+main{background:#eaf2f9}
+.hero{background:linear-gradient(#d3e4f4,#fffdf9 50%)}
+section{background:#fffdf9}
+.door{background:radial-gradient(circle,#f4f9fd,#b7d0e8 80%);box-shadow:inset 0 0 0 12px #c9dcef,inset 0 0 0 14px #b59455}
+#seal{background:#fffdf9}
+.curtain{background:repeating-linear-gradient(90deg,#cfe0f1,#f7fbff 18px,#b5cce4 40px)}
+.scratch div{background:#eef4fa}
+.petal{color:#8fb0d4}
+/* full screen floral */
+:root{--g:#56664a;--gold:#a8803c;--bg:#f7e6d2;--ink:#4a3a2c}
+body{background:#3f4a36}
+main{background:linear-gradient(#fbeedd,#f3dcc3,#fbeedd);overflow:hidden}
+section,.hero{position:relative;margin:0;border:0;outline:0;border-radius:0;background:none;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:110px 34px;box-sizing:border-box}
+section:not(.hero)::before{content:none}
+h1{font-size:76px}h2{font-size:48px}
+.fl{position:absolute;width:170px;height:170px;pointer-events:none}
+.tl{left:-18px;top:-18px}.br{right:-18px;bottom:-18px;transform:rotate(180deg)}
+.door{background:radial-gradient(circle,#7d8c6a,#4d5a40 80%);box-shadow:inset 0 0 0 12px #4d5a40,inset 0 0 0 14px #d8b45c}
+.curtain{background:repeating-linear-gradient(90deg,#e6c6a4,#fbead6 18px,#d4ab84 40px)}
+#seal{background:#fbeedd}
+.scratch div{background:#fff8f0}
+.petal{top:-40px;width:16px;height:21px;border-radius:80% 0 80% 0;background:linear-gradient(135deg,#f6b7bd,#cf5f73);z-index:8}
+@media(prefers-reduced-motion:reduce){.petal{display:block}}
+/* black gold white */
+:root{--g:#d4af37;--gold:#d4af37;--bg:#000;--ink:#fff;color-scheme:dark}
+body{background:#000}
+main{max-width:none;background:radial-gradient(circle at 50% 0,#1c1a14,#000 60%)}
+section,.hero{background:none;padding:110px max(34px,calc(50% - 250px));border-bottom:1px solid #d4af3755}
+h1{text-shadow:none}
+@media(min-width:700px){.fl{width:300px;height:300px}}
+.door{background:#000;box-shadow:inset 0 0 0 12px #000,inset 0 0 0 14px #d4af37}
+.curtain{background:repeating-linear-gradient(90deg,#000,#24221d 22px,#000 46px);border-bottom:4px solid #d4af37}
+.open .cl{transform:translateX(-101%)}.open .cr{transform:translateX(101%)}
+#seal{background:#000;color:#d4af37}
+.scratch div{background:#fff;color:#000}
+.scratch b{color:#000}
+#count span{background:#000;color:#fff}
+.btn{background:#d4af37;color:#000}
+textarea,input{background:#111;color:#fff}
+#music{background:#000;color:#d4af37}
+.petal{background:linear-gradient(135deg,#fff1b8,#b8902c)}
+/* jali border */
+.fl{left:auto;top:auto}.tl{left:6px;top:6px}.br{right:6px;bottom:6px}
+section::after{content:'';position:absolute;inset:6px;border:1px solid #d4af3788;pointer-events:none}
+/* side curtains + phone */
+.curtain{border-bottom:0}.cl{border-right:3px solid #d4af37;border-radius:0 0 60% 0}.cr{border-left:3px solid #d4af37;border-radius:0 0 0 60%}
+.open .cl{transform:translateX(calc(-100% + 70px))}.open .cr{transform:translateX(calc(100% - 70px))}
+@media(max-width:699px){.open .cl{transform:translateX(calc(-100% + 22px))}.open .cr{transform:translateX(calc(100% - 22px))}
+section,.hero{padding:96px 34px}.fl{width:110px;height:110px}.tl{left:18px}.br{right:18px}h1{font-size:60px}h2{font-size:38px}}
+</style></head><body>
+<div class="curtain cl"></div><div class="curtain cr"></div>
+<button id="music" aria-label="Music on or off">♪</button>
+<div class="door l"></div><div class="door r"></div>
+<button id="seal">A & A<br><small>Tap to open</small></button>
+<main>
+<section class="hero">
+<p>Bismillah-ir-Rahman-ir-Rahim<br>Together with their families</p>
+<h1>Ahmed</h1><p>son of Mr. & Mrs. Tariq Mehmood</p><h2>&</h2>
+<h1>Ayesha</h1><p>daughter of Mr. & Mrs. Imran Ali</p>
+<p>request the pleasure of your company at their wedding</p>
+</section>
+<section><h2>Scratch to reveal</h2>
+<div class="scratch"><div>Save the date<br><b>14 February 2027</b><br>Sunday</div><canvas width="250" height="220" aria-label="Scratch to see the date"></canvas></div></section>
+<section><h2>Counting down</h2><div id="count"></div></section>
+<section><h2>Programme</h2><ol>
+<li><b>Mehndi</b><br>Friday, 12 February, 7:00 pm<br>Family home, Model Town</li>
+<li><b>Baraat</b><br>Sunday, 14 February, 7:00 pm<br>Royal Garden Marquee</li>
+<li><b>Walima</b><br>Monday, 15 February, 8:00 pm<br>Royal Garden Marquee</li></ol></section>
+<section><h2>Venue</h2><p>Royal Garden Marquee<br>Main Boulevard, Lahore</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Main+Boulevard+Lahore">View on Google Maps</a></section>
+<section><h2>Dress code</h2><p>Ladies: festive formals in pastel shades<br>Gentlemen: sherwani, kurta or suit</p></section>
+<section><h2>Gifts</h2><p>Your presence and prayers are the greatest gift.</p></section>
+<section><h2>Send your wishes</h2>
+<input id="n" placeholder="Your name"><textarea id="m" rows="3" placeholder="Your dua or message"></textarea>
+<a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/">Send on WhatsApp</a></section>
+<section><h2>We can’t wait to celebrate with you</h2><p>Ahmed & Ayesha</p></section>
+</main>
+<script>
+const $=s=>document.querySelector(s);
+let ac,timer,i=0;
+function play(){ac=ac||new AudioContext();ac.resume();timer=setInterval(()=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.frequency.value=[262,330,392,523,440,392,330,294][i++%8];g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+1.6);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+1.7)},520)}
+function toggle(){if(timer){clearInterval(timer);timer=0}else play();$('#music').textContent=timer?'♫':'♪'}
+$('#music').onclick=toggle;
+$('#seal').onclick=()=>{document.body.classList.add('open');scrollTo(0,0);if(!timer)toggle();for(let k=0;k<14;k++){const p=document.createElement('span');p.className='petal';p.style.cssText=`left:${Math.random()*96}%;animation-duration:${6+Math.random()*6}s;animation-delay:${Math.random()*7}s`;document.body.append(p)}};
+const c=$('canvas'),x=c.getContext('2d');
+x.fillStyle='#b8942f';x.fillRect(0,0,250,220);x.fillStyle='#e9d28f';
+for(let i=0;i<500;i++)x.fillRect(Math.random()*250,Math.random()*220,2,2);
+const rub=e=>{if(e.type=='pointermove'&&!e.buttons&&e.pointerType=='mouse')return;const r=c.getBoundingClientRect();x.globalCompositeOperation='destination-out';x.beginPath();x.arc(e.clientX-r.left,e.clientY-r.top,22,0,7);x.fill()};
+c.onpointerdown=c.onpointermove=rub;
+const end=new Date('2027-02-14T19:00:00+05:00');
+function tick(){let s=Math.max(0,(end-Date.now())/1000|0);$('#count').innerHTML=[['days',86400],['hours',3600],['mins',60],['secs',1]].map(([l,v])=>{const n=s/v|0;s%=v;return`<span><b>${n}</b>${l}</span>`}).join('')}
+tick();setInterval(tick,1000);
+$('#wa').onclick=e=>{e.currentTarget.href='https://wa.me/?text='+encodeURIComponent($('#m').value+' — '+$('#n').value)};
+const rose=(a,b,r)=>`<g transform="translate(${a} ${b})"><circle r="${r}" fill="#d4af37"/><circle r="${r*.7}" fill="#fff"/><circle cx="2" r="${r*.42}" fill="#b8902c"/><circle r="${r*.18}" fill="#fff"/></g>`;
+const leaf=(a,b,d)=>`<ellipse cx="${a}" cy="${b}" rx="18" ry="7" fill="#8c7330" transform="rotate(${d} ${a} ${b})"/>`;
+const unused='<path d="M10 160Q20 30 165 12" stroke="#d4af37" stroke-width="2" fill="none"/>'+[[78,22,20],[112,34,-35],[140,10,15],[22,88,70],[36,120,35],[10,145,100],[75,60,45]].map(v=>leaf(...v)).join('')+rose(40,40,30)+rose(95,18,17)+rose(18,100,18)+rose(140,18,9)+rose(20,142,9);
+const petal=(d,len)=>`<path transform="rotate(${d} 8 8)" d="M8 8Q${len*.6} -6 ${len} 8Q${len*.6} 22 8 8ZM16 8H${len-10}"/>`;
+const curl='<path d="M58 14C80 44 112 40 112 22C112 8 92 10 94 22C95 29 104 28 103 22M108 32C122 48 150 42 150 24C150 12 134 13 136 23C137 29 144 28 143 24M76 33Q84 56 66 66Q62 46 76 33M122 41Q128 56 116 62Q112 50 122 41"/>';
+const art='<g fill="none" stroke="#d4af37" stroke-width="1.6" stroke-linecap="round"><path d="M4 168V4H168M10 150V10H150" stroke-width="2.4"/>'+[0,22,45,68,90].map(d=>petal(d,d%45?44:56)).join('')+'<path d="M66 8A58 58 0 0 1 8 66M72 8A64 64 0 0 1 8 72"/>'+curl+`<g transform="matrix(0 1 1 0 0 0)">${curl}</g>`+'</g>';
+document.querySelectorAll('section').forEach(s=>['tl','br'].forEach(k=>s.insertAdjacentHTML('beforeend',`<svg class="fl ${k}" viewBox="0 0 170 170" aria-hidden="true">${art}</svg>`)));
+</script></body></html>
